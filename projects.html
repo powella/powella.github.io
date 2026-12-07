@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projects — Drew Powell</title>
+    <meta name="description" content="Live games, apps and experiments by Andrew “Drew” Powell — what is shipped, what is still in progress, and where to find each one.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+    <div class="bg" aria-hidden="true">
+      <div class="aurora"><i></i><i></i><i></i></div>
+      <div class="grid-lines"></div>
+    </div>
+
+    <header class="nav" id="nav">
+      <div class="wrap nav__inner">
+        <a class="brand" href="index.html#top" aria-label="Drew Powell, back to top">
+          <span class="brand__mark">DP</span>
+          <span class="brand__text">drew&nbsp;powell</span>
+        </a>
+        <nav class="nav__links" id="navLinks" aria-label="Sections">
+          <a href="index.html#about">About</a>
+          <a href="index.html#work">Work</a>
+          <a class="is-active" href="projects.html" aria-current="page">Projects</a>
+          <a href="index.html#experience">Experience</a>
+          <a href="index.html#skills">Skills</a>
+          <a href="index.html#contact">Contact</a>
+          <a class="nav__cta" href="https://github.com/powella" target="_blank" rel="noreferrer">GitHub&nbsp;↗</a>
+        </nav>
+        <button class="nav__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section page-head" id="top">
+        <div class="wrap">
+          <header class="sec-head" data-reveal>
+            <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Projects</p>
+            <h1>Things I'm <em>building</em>.</h1>
+            <p class="sec-lede">Games, apps and the site itself — the ones that are live, and the ones still being wired up. Each card goes wherever the project actually lives: its playable page or its repository.</p>
+          </header>
+
+          <div class="cards" id="projectGrid"></div>
+
+          <noscript>
+            <p class="sec-lede">This list is loaded from <code>js/projects.js</code>, so it needs JavaScript to show. The repositories are all at <a href="https://github.com/powella" target="_blank" rel="noreferrer">github.com/powella</a>.</p>
+          </noscript>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer__inner">
+        <p>© <span id="year">2026</span> Andrew “Drew” Powell — Chicago, Illinois.</p>
+        <p class="footer__meta">No trackers. No build step. No template.</p>
+        <a class="footer__top" href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="js/projects.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

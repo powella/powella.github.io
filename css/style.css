@@ -740,6 +740,54 @@ h2 em, h1 em { font-style: italic; color: var(--lime); }
 }
 .card--ghost h3 { color: #dbe4da; }
 
+/* ---------- projects page ---------- */
+
+.page-head {
+  padding-top: clamp(126px, 13vw, 164px);
+  border-top: 0;
+}
+
+.page-head .sec-head h1 {
+  margin: 14px 0 0;
+  font-size: clamp(2.6rem, 6vw, 4.4rem);
+  line-height: 1.02;
+}
+
+.cards > .sec-lede { grid-column: 1 / -1; }
+
+.card__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 9.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.card__status::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.card__status--live {
+  border-color: rgba(200, 245, 106, 0.42);
+  background: rgba(200, 245, 106, 0.09);
+  color: var(--lime);
+}
+.card__status--in-progress {
+  border-color: rgba(121, 223, 201, 0.38);
+  background: rgba(121, 223, 201, 0.08);
+  color: var(--teal);
+}
+.card__status--private {
+  color: var(--muted);
+}
+
 /* ---------- log / now ---------- */
 
 .log {
@@ -858,6 +906,10 @@ h2 em, h1 em { font-style: italic; color: var(--lime); }
   .term__body { min-height: 232px; }
   .scroll-hint { display: none; }
   .about { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 920px) and (min-width: 821px) {
+  .nav__links { gap: 20px; }
 }
 
 @media (max-width: 820px) {
@@ -1147,6 +1199,10 @@ h2 em, h1 em { font-style: italic; color: var(--lime); }
 }
 
 /* ---------- responsive (career sections) ---------- */
+
+@media (max-width: 560px) {
+  .page-head { padding-top: 112px; }
+}
 
 @media (max-width: 960px) {
   .facts { grid-template-columns: 1fr 1fr; gap: 20px 18px; }
